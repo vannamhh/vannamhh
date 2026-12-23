@@ -1,0 +1,21 @@
+# pho65middletown.com: WordPress site for a restaurant in New York
+
+![Menu page of the Phở 65 website](images/pho65-menu.jpg)
+
+- **Site:** https://pho65middletown.com
+- **Client:** Phở 65, a Vietnamese restaurant, café and bakery in Middletown, New York
+- **My role:** I coded this site myself: the custom theme code and the plugins listed below. Claude helped with parts of it.
+- **Stack:** WordPress, Flatsome child theme, PHP, SCSS, JavaScript, Contact Form 7, ChowNow
+
+## What the restaurant needed
+
+A site where guests can read the menu, order online, ask for a table or catering, and buy a gift card. Staff also needed to change the menu and opening notices without a developer.
+
+## What I built
+
+- **Custom theme code** on top of Flatsome, with separate styles for each page and phone layouts.
+- **Menu plugin**, [pho-menu-grid](https://github.com/vannamhh/pho-menu-grid): dishes are edited in the WordPress admin and shown in category tabs.
+- **Online ordering plugin:** one switch turns every "Order Online" button on or off. When it is on, the buttons open ChowNow. When it is off, guests see a "Coming soon" message.
+- **Announcement plugin:** a pop-up for holiday hours or events that starts and ends on set dates.
+- **Reservation form** for large parties, private events and catering, with fields that change with the type of request.
+- **Speed work:** critical CSS, font and image preloading, and lazy loading.
