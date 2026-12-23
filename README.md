@@ -5,6 +5,7 @@ I fix and maintain WordPress sites, write custom plugins, and build small tools.
 ## Recent work
 
 - [Fast landing pages for ad traffic](case-studies/freshbrand.md): how I made Google Ads clicks load from cache on a bilingual WordPress site.
+- [A 119-page PDF turned into an interactive website](case-studies/portfolio-freshbrand.md): how I built [portfolio.freshbrand.co](https://portfolio.freshbrand.co) with Next.js and GSAP.
 
 ## Code
 
