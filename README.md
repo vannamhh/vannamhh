@@ -5,7 +5,7 @@ I fix and maintain WordPress sites, write custom plugins, and build small tools.
 ## Recent work
 
 - [Fast landing pages for ad traffic](case-studies/freshbrand.md): how I made Google Ads clicks load from cache on a bilingual WordPress site.
-- [Restaurant site in New York](case-studies/pho65.md): theme code and custom menu, ordering and announcement plugins for [Phở 65](https://pho65middletown.com).
+- [Restaurant site in New York](case-studies/pho65.md): theme code and custom menu, Square sync, ordering and announcement plugins for [Phở 65](https://pho65middletown.com).
 - [Study-abroad site](case-studies/duhocmiddletown.md): custom theme, event pages and forms for [Du học Middletown](https://duhocmiddletown.com).
 - [A 119-page PDF turned into an interactive website](case-studies/portfolio-freshbrand.md): how I built [portfolio.freshbrand.co](https://portfolio.freshbrand.co) with Next.js and GSAP.
 
