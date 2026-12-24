@@ -4,8 +4,8 @@
 
 - **Site:** https://pho65middletown.com
 - **Client:** Phở 65, a Vietnamese restaurant, café and bakery in Middletown, New York
-- **My role:** I coded this site myself: the child theme and the plugins listed below. Claude helped with parts of it.
-- **Stack:** WordPress, Flatsome child theme, PHP, SCSS, JavaScript, Contact Form 7, ChowNow, Square API
+- **My role:** I coded this site myself: the custom theme and the plugins listed below. Claude helped with parts of it.
+- **Stack:** WordPress, custom theme, Flatsome UX Builder, PHP, SCSS, JavaScript, Contact Form 7, ChowNow, Square API
 
 ## What the restaurant needed
 
@@ -13,7 +13,7 @@ A site where guests can read the menu, order online, ask for a table or catering
 
 ## What I built
 
-- **Custom theme code** on top of Flatsome, with separate styles for each page and phone layouts.
+- **Custom theme:** the layout and styling are coded for this site. Flatsome is used only for its page builder, so staff can edit pages. It has separate styles for each page and phone layouts.
 - **Menu plugin**, [pho-menu-grid](https://github.com/vannamhh/pho-menu-grid): dishes are edited in the WordPress admin and shown in category tabs.
 - **Square sync plugin:** brings dishes, prices, descriptions, categories and photos from the restaurant's Square account into the website menu. Staff can preview every change before it is applied, and dishes removed from Square are hidden, not deleted.
 - **Online ordering plugin:** one switch turns every "Order Online" button on or off. When it is on, the buttons open ChowNow. When it is off, guests see a "Coming soon" message.
