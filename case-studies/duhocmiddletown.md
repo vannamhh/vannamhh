@@ -4,7 +4,7 @@
 
 - **Site:** https://duhocmiddletown.com (in Vietnamese)
 - **Client:** Du học Middletown, which helps Vietnamese students apply to two schools in New York
-- **My role:** I coded the custom theme for this site myself. Claude helped with parts of it.
+- **My role:** I coded the child theme for this site myself. Claude helped with parts of it.
 - **Stack:** WordPress, Flatsome child theme, PHP, SCSS, JavaScript, GSAP, Contact Form 7
 
 ## What the client needed

@@ -4,7 +4,7 @@
 
 - **Site:** https://pho65middletown.com
 - **Client:** Phở 65, a Vietnamese restaurant, café and bakery in Middletown, New York
-- **My role:** I coded this site myself: the custom theme code and the plugins listed below. Claude helped with parts of it.
+- **My role:** I coded this site myself: the child theme and the plugins listed below. Claude helped with parts of it.
 - **Stack:** WordPress, Flatsome child theme, PHP, SCSS, JavaScript, Contact Form 7, ChowNow, Square API
 
 ## What the restaurant needed
