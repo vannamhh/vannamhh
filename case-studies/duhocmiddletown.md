@@ -13,7 +13,7 @@ Parents and students compare two schools before they ask for advice. The site ha
 
 ## What I built
 
-- **Custom theme:** the layout and styling are coded for this site. Flatsome is used only for its page builder. It has page styles for the schools, programs, tuition, scholarships and blog.
+- **Custom theme:** the layout and styling are coded for this site. Flatsome is used only for its page builder. The theme has page styles for the schools, programs, tuition, scholarships and blog.
 - **Event landing pages** for summer camps and seminars, each with its own registration form.
 - **Consultation form** that collects student details and program choice.
 - **Video plugin**, [vn-youtube-embed](https://github.com/vannamhh/vn-youtube-embed), for the photo and video pages.
